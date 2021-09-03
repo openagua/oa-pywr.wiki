@@ -1,5 +1,3 @@
-Welcome to the oa-pywr wiki!
-
 # Pywr installation on Windows
 
 The Pywr instructions on how to install on Windows is somewhat limited. Here are the "normal" steps:
